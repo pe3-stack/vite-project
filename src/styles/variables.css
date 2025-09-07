@@ -1,0 +1,9 @@
+:root {
+  --color-primary: #4a90e2;
+  --color-secondary: #50e3c2;
+
+  --color-label-primary: #acacac;
+  --font-base: "Inter", sans-serif;
+  --font-size-base: 16px;
+  --spacing-unit: 8px;
+}
